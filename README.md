@@ -1,16 +1,37 @@
-## Hi there 👋
+## Hi, I'm Kiran Gowda T
 
-<!--
-**kirangowda-t/kirangowda-t** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work on **making AI run fast on the hardware it actually ships on**: phones, embedded boards and field robots.
+I came to this from robotics. I spent years building a rocker-bogie field robot, and getting its weed detector to run in real time on the robot is what pulled me into systems research.
 
-Here are some ideas to get you started:
+📍 Bengaluru, India · B.E. (Honours) Electronics & Communication Engineering, VTU, 2026
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Research
+
+**Accepted Is Not Accelerated: NNAPI and GPU Delegation on Four Mobile SoCs** — preprint, 2026
+[Paper (DOI)](https://doi.org/10.5281/zenodo.24816944) · [Data & code](https://github.com/kirangowda-t/nnapi-delegation-data)
+
+Up to 312 TensorFlow Lite models measured on the CPU, NNAPI and GPU of four phones (MediaTek Dimensity, Samsung Exynos, Qualcomm Snapdragon, Google Tensor). A delegate "accepting" a model says little about whether it gets faster: of the models NNAPI accepted, 94% ran more than 10% faster than the CPU on the Dimensity phone, but only 10% did on the Exynos phone, even though its driver claimed nearly all of their operators. One script reproduces every number in the paper.
+
+**AI laser-weeding agricultural robot** — OAIC 2026 (accepted, first author)
+An autonomous rocker-bogie robot that detects weeds with an onboard vision model and removes them with a laser.
+
+<!-- ROBOT DEMO GIF: add here -->
+
+**Edge TPU compiler partitioning (in progress)**
+Characterising how the Edge TPU compiler splits models between the accelerator and the CPU across 100+ architectures, and predicting the outcome without running the compiler.
+
+---
+
+### Experience & recognition
+
+- **Intern, CMTI Bengaluru** (Central Manufacturing Technology Institute), May–Jul 2025
+- **Pre-incubation agreement, AIC-RRU**, Nov 2024, for the agricultural robot
+- **National robotics prizes:** CMTI National Conference on Robotics 2023; IIT Patna Techno-Tricks 2023
+
+---
+
+### Contact
+
+✉️ tkirangowda15@gmail.com · 🆔 [ORCID 0009-0003-3360-226X](https://orcid.org/0009-0003-3360-226X)
