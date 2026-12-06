@@ -20,6 +20,12 @@ An autonomous rocker-bogie robot that detects weeds with an onboard vision model
 
 <!-- ROBOT DEMO GIF: add here -->
 
+**Split-node wearable vision-to-speech aid for visually impaired users** — IEEE ICEAMST 2026 (accepted, first author)  
+Lightweight eyewear carries only a camera; a waist-worn Raspberry Pi with an Edge TPU runs detection and reads text only when needed. In a pilot with eight visually impaired volunteers it identified 498/500 banknotes and 490/500 objects.
+
+**Portable vision-to-speech assistive system on Raspberry Pi** — ICGCP 2026 (published, first author)  
+The CPU-only first version of the aid: a YOLOv11n TFLite detector on a Raspberry Pi 4B with offline speech output. Its 418 ms per frame is what pushed me towards dedicated accelerators.
+
 **Edge TPU compiler partitioning (in progress)**  
 Characterising how the Edge TPU compiler splits models between the accelerator and the CPU across 100+ architectures, and predicting the outcome without running the compiler.
 
