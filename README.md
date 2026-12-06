@@ -19,7 +19,7 @@ Up to 312 TensorFlow Lite models measured on the CPU, NNAPI and GPU of four phon
 **AI laser-weeding agricultural robot** — OAIC 2026 (accepted, first author)  
 An autonomous rocker-bogie robot that detects weeds with an onboard vision model and removes them with a laser.
 
-<!-- ROBOT DEMO GIF: add here -->
+<img src="https://kirangowda-t.github.io/img/robot_tilled.jpg" alt="Rocker-bogie robot on tilled soil" width="420">
 
 **Split-node wearable vision-to-speech aid for visually impaired users** — IEEE ICEAMST 2026 (accepted, first author)  
 Lightweight eyewear carries only a camera; a waist-worn Raspberry Pi with an Edge TPU runs detection and reads text only when needed. In a pilot with eight visually impaired volunteers it identified 498/500 banknotes and 490/500 objects.
