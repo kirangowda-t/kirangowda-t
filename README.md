@@ -4,7 +4,8 @@ I work on **making AI run fast on the hardware it actually ships on**: phones, e
 
 I came to this from robotics. I spent years building a rocker-bogie field robot, and getting its weed detector to run in real time on the robot is what pulled me into systems research.
 
-📍 Bengaluru, India · B.E. (Honours) Electronics & Communication Engineering, VTU, 2026
+📍 Bengaluru, India · B.E. (Honours) Electronics & Communication Engineering, VTU, 2026  
+🌐 **Homepage:** [kirangowda-t.github.io](https://kirangowda-t.github.io)
 
 ---
 
