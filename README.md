@@ -36,7 +36,7 @@ Characterising how the Edge TPU compiler splits models between the accelerator a
 
 - **Project Intern, CMTI Bengaluru** (Central Manufacturing Technology Institute), May 2025 – May 2026
 - **Pre-incubation agreement, AIC-RRU**, Nov 2024, for the agricultural robot
-- **1st Prize**, IIT Patna + IEEE Robotics competition (2024)
+- **1st Prize**, TechnoTricks, IEEE National Symposium of Research Scholars, IIT Patna (2023)
 - **3rd Prize**, National Conference on Robotics, CMTI + IISc (2023)
 
 ---
